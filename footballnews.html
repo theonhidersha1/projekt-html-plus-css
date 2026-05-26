@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Football Daily</title>
+
+<link rel="stylesheet" href="news.css">
+
+</head>
+<body>
+
+<div class="app">
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+        ⚽ Football Daily
+    </div>
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+
+            <h2>Menu</h2>
+
+            <a onclick="show('home')">🏠 Home</a>
+            <a onclick="show('scores')">📊 Scores</a>
+            <a onclick="show('news')">📰 News</a>
+
+            <!-- SMALL NEWS -->
+            <div class="side-images">
+
+                <div class="side-item">
+                    <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?q=80&w=500">
+                    <p>Transfers</p>
+                </div>
+
+                <div class="side-item">
+                    <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=500">
+                    <p>Top Players</p>
+                </div>
+
+                <div class="side-item">
+                    <img src="https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?q=80&w=500">
+                    <p>League News</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="content">
+
+            <!-- HOME -->
+            <div id="home" class="page active">
+
+                <div class="hero">
+
+                    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=1200">
+
+                    <div class="hero-text">
+                        <h1>Champions League Final Drama</h1>
+                        <p>
+                            Last minute goal decides the biggest game of the season.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="card">
+                    <h3>🔥 Transfer News</h3>
+                    <p>Big clubs preparing huge summer deals.</p>
+                </div>
+
+                <div class="card">
+                    <h3>⚽ Premier League Race</h3>
+                    <p>The title race is getting tighter every week.</p>
+                </div>
+
+            </div>
+
+            <!-- SCORES -->
+            <div id="scores" class="page">
+
+                <div class="score">Real Madrid 2 - 1 Barcelona</div>
+                <div class="score">Manchester City 3 - 0 Arsenal</div>
+                <div class="score">Liverpool 1 - 1 Chelsea</div>
+                <div class="score">Milan 2 - 0 Juventus</div>
+                <div class="score">PSG 4 - 2 Marseille</div>
+                <div class="score">Bayern 3 - 1 Dortmund</div>
+                <div class="score">Inter 2 - 2 Napoli</div>
+                <div class="score">Atletico 1 - 0 Sevilla</div>
+                <div class="score">Benfica 2 - 1 Porto</div>
+                <div class="score">Ajax 3 - 2 Feyenoord</div>
+
+            </div>
+
+            <!-- NEWS -->
+            <div id="news" class="page">
+
+                <div class="news-item">
+
+                    <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?q=80&w=1200">
+
+                    <div class="news-text">
+                        <h3>🔥 Premier League Title Race Heats Up</h3>
+                        <p>
+                            Arsenal dhe Manchester City vazhdojnë garën për titullin.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="news-item">
+
+                    <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1200">
+
+                    <div class="news-text">
+                        <h3>⚽ Mbappé Scores Hat-Trick Again</h3>
+                        <p>
+                            Mbappé shënon tre gola në një fitore spektakolare.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="news-item">
+
+                    <img src="https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?q=80&w=1200">
+
+                    <div class="news-text">
+                        <h3>🚑 Star Player Injured Before Final</h3>
+                        <p>
+                            Një lojtar kryesor dëmtohet para finales së madhe.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="news-item">
+
+                    <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=1200">
+
+                    <div class="news-text">
+                        <h3>🏆 Champions League Semi-Final Set</h3>
+                        <p>
+                            Katër ekipet më të mira përballen këtë javë.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="news-item">
+
+                    <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?q=80&w=1200">
+
+                    <div class="news-text">
+                        <h3>💰 Massive Transfer Deal Close</h3>
+                        <p>
+                            Një transferim rekord është shumë pranë finalizimit.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT BAR -->
+        <div class="rightbar">
+
+            <h2>🔴 Live</h2>
+
+            <div class="live-box">RM 2-1 BAR</div>
+            <div class="live-box">MCI 3-0 ARS</div>
+            <div class="live-box">LIV 1-1 CHE</div>
+            <div class="live-box">PSG 4-2 MAR</div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function show(page){
+
+    document.querySelectorAll('.page').forEach(p=>{
+        p.classList.remove('active');
+    });
+
+    document.getElementById(page).classList.add('active');
+}
+
+</script>
+
+</body>
+</html>
